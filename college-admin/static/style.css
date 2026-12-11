@@ -1,0 +1,10 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f6f8;color:#1f2933}
+nav{background:#1f3a5f;padding:14px 24px}
+nav a{color:#fff;margin-right:20px;text-decoration:none}
+main{max-width:900px;margin:24px auto;padding:0 16px}
+input,button{padding:8px;margin:4px;border:1px solid #bbc;border-radius:5px}
+button{background:#1f3a5f;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px}
+th,td{padding:10px;border-bottom:1px solid #dde;text-align:left}
+th{cursor:pointer}
+#msg{color:#b00020}
